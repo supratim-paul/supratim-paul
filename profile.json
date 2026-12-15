@@ -1,0 +1,27 @@
+{
+  "username": "supratim-paul",
+  "name": "Supratim Paul",
+  "accent": "#d7ff3c",
+  "roles": ["Full stack developer", "secure REST APIs", "IoT"],
+  "chips": ["@supratim-paul", "open to internships"],
+  "headlines": [
+    "Full stack apps built secure, shipped live.",
+    "Real time sync, security tooling and IoT.",
+    "3 live demos you can open today."
+  ],
+  "about": "Software developer from Siliguri, India. I build real time collaboration, security tooling and IoT products with Node.js, React, FastAPI and PostgreSQL. Every web project below is deployed, so you can open it before you write to me.",
+  "now": "open to internships and freelance work in full stack and backend development.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/supratim-paul", "url": "https://www.linkedin.com/in/supratim-paul/"},
+    {"kind": "website", "label": "Email", "handle": "supratimpaul06dev", "url": "mailto:supratimpaul06dev@gmail.com"},
+    {"kind": "github", "label": "GitHub", "handle": "@supratim-paul", "url": "https://github.com/supratim-paul"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "syncpad", "description": "Real time collaborative code and notes rooms with live sync.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "webguard", "description": "Website security scanner with a 0 to 100 risk score and scan history.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "overhead-satellite-tracker", "description": "Live 3D tracker for 10k+ satellites on a CesiumJS globe.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "AeroSync", "description": "ESP32 air quality and hazard monitor with a live dashboard.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["js", "py", "react", "nodejs", "fastapi", "postgres", "sqlite", "firebase", "git", "github", "html", "css", "tailwind", "cpp"]
+}
