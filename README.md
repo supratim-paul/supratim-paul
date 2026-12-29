@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Supratim Paul. Full stack developer / secure REST APIs / IoT.">
+  <img src="assets/hero.svg" width="100%" alt="Supratim Paul. Full stack developer / secure REST APIs.">
 </p>
 
 <p align="center">
